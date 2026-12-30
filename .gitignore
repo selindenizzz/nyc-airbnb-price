@@ -1,0 +1,14 @@
+# Course material and old drafts: not part of the public repository
+*.ppt
+*.pptx
+project info_*.pdf
+old_v2/
+archive*.zip
+~$*
+
+# Python and Jupyter caches
+__pycache__/
+.ipynb_checkpoints/
+
+# Original copy of the IEEE template (a converted copy is in report/)
+conference-template-a4*.docx
